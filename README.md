@@ -1,2 +1,2 @@
 # SPC-COURSE-PLAN
-My spc course plan products
+My spc course plan programs
